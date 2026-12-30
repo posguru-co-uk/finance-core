@@ -2,6 +2,9 @@
 
 **Breaking**, **New**, **Fix**, **Change**, **Others**
 
+## 4.9.0 (2026-12-30)
+**New** [Pos-I172](https://sprints.zoho.in/workspace/posguruindia#P7/itemdetails/I172) Add auto_subscription_renewal attribute to PartnerProfileAttributes
+
 ## 4.8.2 (2026-11-24)
 **Fix** [POSWEB-2962](https://posguru.atlassian.net/browse/POSWEB-2962) Add override true for roomTime attribute
 

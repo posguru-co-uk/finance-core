@@ -673,6 +673,13 @@ const PartnerProfileAttributes = {
     override: true,
     jsonProperty: "skipSubscription",
     format: (value) => isBoolean(value)
+  },
+  AUTO_SUBSCRIPTION_RENEWAL: {
+    attribute: "auto_subscription_renewal",
+    value: true,
+    override: true,
+    jsonProperty: "autoSubscriptionRenewal",
+    format: (value) => isBoolean(value)
   }
 };
 const AdminProfileAttributes = {
