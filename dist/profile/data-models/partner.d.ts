@@ -36,4 +36,5 @@ export declare const PartnerProfileAttributes: {
     ROOM_CHECK_OUT_TIME: AttributeConfig<string | null>;
     SUBSCRIPTION_PLANS: AttributeConfig<string[]>;
     SKIP_SUBSCRIPTION: AttributeConfig<boolean>;
+    AUTO_SUBSCRIPTION_RENEWAL: AttributeConfig<boolean>;
 };

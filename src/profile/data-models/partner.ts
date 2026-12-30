@@ -258,5 +258,12 @@ export const PartnerProfileAttributes = {
     jsonProperty: "skipSubscription",
     format: (value: any) => isBoolean(value),
   } as AttributeConfig<boolean>,
+  AUTO_SUBSCRIPTION_RENEWAL: {
+    attribute: 'auto_subscription_renewal',
+    value: true,
+    override: true,
+    jsonProperty: "autoSubscriptionRenewal",
+    format: (value: any) => isBoolean(value),
+  } as AttributeConfig<boolean>,
 };
 
